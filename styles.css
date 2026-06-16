@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #1b2a4a; /* azul oscuro, contrasta con el amarillo */
+    color: #ffffff;
+}
+
+section#inicio {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+section#inicio img {
+    max-width: 300px;
+    width: 100%;
+    height: auto;
+    border: 5px solid #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    margin-top: 20px;
+}
